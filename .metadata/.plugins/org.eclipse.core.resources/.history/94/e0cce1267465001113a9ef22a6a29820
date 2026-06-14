@@ -1,0 +1,48 @@
+package com.personalloan;
+
+import java.util.Scanner;
+
+public class PersonalLoan {
+	
+	Scanner sc = new Scanner(System.in);
+	double getEmployeeSalary() {
+		System.out.println("Enter your Salary");
+		double salary=sc.nextDouble();
+	
+		return salary;
+	}
+	int getEmployeeage() {
+		System.out.println("Enter Your age");
+		int age=sc.nextInt();
+		return age;
+	}
+	 int getCibilScore() {
+		 System.out.println("Enter your CibilScore");
+		 int cibil =sc.nextInt();
+		 return cibil;
+	 }
+	 double roiInfo() {
+		 double roi;
+		 
+		 int cibilscore = getCibilScore();
+		 if (cibilscore>=300 && cibilscore<=599) {
+			 System.out.println("Poor Score");
+			 roi=11.0;
+		 }else if(cibilscore>= 600&& cibilscore<=699) {
+			 System.out.println("Fair Score");
+			 roi=10.0;
+		 }else if(cibilscore>=700 && cibilscore<=749) {
+			 System.out.println("Good Score");
+			 roi=9.0;
+		 }else if(cibilscore>=700 && cibilscore<=749) {
+			 System.out.println("Good Score");
+			 roi=.0;
+		 return roi =12.0;
+	 }
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

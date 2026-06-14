@@ -1,0 +1,33 @@
+package com.selfpractic;
+
+public class MatrixOperation {
+
+	public static void main(String[] args) {
+		int[][] arr = { { 1, 2, 3 }, { 4, 5, 6 }, { 7, 8, 9 } };
+		int n = arr.length;
+		for (int i = 0; i < n; i++) {
+			if (i % 2 == 0) {
+				for (int j = 0; j < arr[i].length / 2; j++) {
+					int temp = arr[i][j];
+					arr[i][j] = arr[i][arr[i].length - 1 - j];
+					arr[i][arr[i].length - 1 - j] = temp;
+				}
+			} else {
+				for (int j = 0; j < arr[i].length; j++) {
+					arr[i][j] = arr[i][j] * 2;
+				}
+			}
+		}
+
+		for (int i = 0; i < n; i++) {
+			arr[i][i] = arr[i][j] * arr[i][j];
+		}
+		for (int i = 0; i < n; i++) {
+			for (int j = 0; j < arr[i].length; j++) {
+				System.out.print(arr[i][j] + " ");
+			}
+			System.out.println();
+		}
+	}
+
+}

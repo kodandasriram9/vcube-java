@@ -1,0 +1,14 @@
+package com.oops02;
+
+public class ShallowCopyTest1 {
+
+	class Student{
+		int sid;
+		String name;
+		
+	}
+	public static void main(String[] args) {
+		
+	}
+
+}

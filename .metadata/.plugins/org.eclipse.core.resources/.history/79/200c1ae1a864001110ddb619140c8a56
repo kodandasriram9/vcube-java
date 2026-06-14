@@ -1,0 +1,14 @@
+package com.collections;
+
+public class Pariofsum {
+
+	public static void main(String[] args) {
+		
+		1. Write a Java program to find all pairs of numbers in a list whose sum equals a given target value.
+		Input:List = [2, 7, 11, 15, 3, 6]
+		Target = 9
+		Output:(2, 7),(3, 6)
+
+	}
+
+}

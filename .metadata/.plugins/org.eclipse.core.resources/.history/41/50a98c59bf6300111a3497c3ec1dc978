@@ -1,0 +1,9 @@
+package com.oops02;
+
+public class ShallowCopyTest1 {
+
+	public static void main(String[] args) {
+		
+	}
+
+}
